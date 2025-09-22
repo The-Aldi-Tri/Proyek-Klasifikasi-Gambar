@@ -3,7 +3,8 @@
 - **[Dicoding](dicoding.com)**
 - Path: **Machine Learning**
 - Course: **Belajar Fundamental Deep Learning**
-- Submission Pertama (2/2): **Proyek Klasifikasi Gambar**.
+- Submission Akhir (2/2): **Proyek Klasifikasi Gambar**.
+- Nilai Submission: ⭐⭐⭐⭐⭐
 
 ## Kriteria Wajib
 
